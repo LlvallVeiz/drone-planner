@@ -1,0 +1,1 @@
+{"bounds":[0.0,0.0,20.0,20.0],"obstacles":[{"center":[6.0,6.0],"radius":2.5,"type":"circle"},{"center":[14.0,13.0],"radius":3.0,"type":"circle"},{"type":"polygon","vertices":[[9.0,2.0],[12.0,2.0],[12.0,6.0],[9.0,6.0]]}]}
